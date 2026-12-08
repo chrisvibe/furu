@@ -1,0 +1,138 @@
+{
+  "x-axis": "R_k_avg",
+  "y-axis": "kqgr_kq",
+  "x-jitter-toggle": [],
+  "x-jitter-min": -0.5,
+  "x-jitter-max": 0.5,
+  "x-bin-width": 0.1,
+  "y-jitter-toggle": [],
+  "y-jitter-min": -0.5,
+  "y-jitter-max": 0.5,
+  "color-by-factor": [
+    "_selection_"
+  ],
+  "color-by-values": [],
+  "color-scale-picker": "Viridis",
+  "color-scale-reverse": [],
+  "agg-group-by": [],
+  "agg-y-mode": "mean",
+  "filter-expr": "",
+  "fields-expr": "",
+  "setting-display-points": 10000,
+  "setting-discrete-threshold": 100,
+  "setting-marker-size": 10,
+  "setting-marker-opacity": 1,
+  "color-as-continuous": [],
+  "legend-show-factor-name": [],
+  "skip-sparse-factors": [
+    "on"
+  ],
+  "overlay-dots-toggle": [],
+  "overlay-line-toggle": [
+    "on"
+  ],
+  "overlay-line-width": 2,
+  "overlay-line-opacity": 1,
+  "overlay-spline-k": 1,
+  "overlay-spline-s": null,
+  "overlay-per-line-toggle": [
+    "on"
+  ],
+  "overlay-spline-ks": [
+    [
+      3,
+      100
+    ],
+    [
+      3,
+      100
+    ],
+    [
+      3,
+      100
+    ],
+    [
+      3,
+      20
+    ],
+    [
+      3,
+      50
+    ]
+  ],
+  "overlay-anchor-left": [
+    "on"
+  ],
+  "overlay-anchor-right": [
+    "on"
+  ],
+  "overlay-y-styles": [],
+  "theme-toggle": [],
+  "_extras": {
+    "factor_filters": {
+      "kqgr_kq": [],
+      "kqgr_gr": [],
+      "kqgr_delta": [],
+      "L_universe": [],
+      "L_universe_label": [
+        "dedicated, r = 1",
+        "dedicated, r = 3",
+        "dedicated, r = 5",
+        "separate draw",
+        "shared pool"
+      ],
+      "D_evaluation": [],
+      "D_tau": [
+        "3"
+      ],
+      "R_init": [
+        "random"
+      ],
+      "R_n_nodes": [
+        "25"
+      ],
+      "I_redundancy": [],
+      "R_k_avg": [],
+      "R_mode": [
+        "heterogeneous"
+      ],
+      "O_mode": [
+        "final-state"
+      ]
+    },
+    "derived_filter_filters": {},
+    "color_offsets": {
+      "shared pool": {
+        "h": 7
+      },
+      "separate draw": {
+        "h": 3
+      },
+      "dedicated, r = 1": {
+        "h": 0
+      },
+      "dedicated, r = 3": {
+        "h": 5
+      },
+      "dedicated, r = 5": {
+        "h": 2
+      }
+    },
+    "viewport": null,
+    "trace_visibility": {
+      "dedicated, r = 1|markers": false,
+      "dedicated, r = 3|markers": false,
+      "dedicated, r = 5|markers": false,
+      "separate draw|markers": false,
+      "shared pool|markers": false,
+      "dedicated, r = 1|lines": true,
+      "dedicated, r = 3|lines": true,
+      "dedicated, r = 5|lines": true,
+      "separate draw|lines": true,
+      "shared pool|lines": true
+    },
+    "figure": {
+      "y_title": "KQ (final state)"
+    }
+  }
+}

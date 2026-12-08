@@ -1,0 +1,109 @@
+{
+  "x-axis": "I_redundancy",
+  "y-axis": [
+    "acc"
+  ],
+  "color-by-factor": [
+    "target",
+    "I_perturbation"
+  ],
+  "legend-show-factor-name": [],
+  "setting-marker-size": 7,
+  "setting-marker-opacity": 1,
+  "filter-expr": "readout == 'summed' and target in ['density_w5_d5', 'density_w5_d10', 'parity_w5_d5', 'parity_w5_d10']",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "polar"
+      ],
+      "grid": [
+        "design"
+      ]
+    },
+    "figure": {
+      "trace_mode": "lines+markers",
+      "x_dodge": 0.05,
+      "axes": {
+        "y": {
+          "range": [
+            0.45,
+            1.0
+          ],
+          "tickmode": "array",
+          "tickvals": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "ticktext": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80",
+            "90",
+            "100"
+          ]
+        }
+      },
+      "x_title": "input fan-out",
+      "y_title": "design accuracy (%)",
+      "hlines": [
+        {
+          "y": 0.7073,
+          "label": "floor, majority",
+          "dash": "dash"
+        }
+      ],
+      "names": {
+        "density_w5_d5 | override": "density",
+        "parity_w5_d5 | override": "parity",
+        "density_w5_d5 | xor": null,
+        "density_w5_d10 | override": null,
+        "density_w5_d10 | xor": null,
+        "parity_w5_d5 | xor": null,
+        "parity_w5_d10 | override": null,
+        "parity_w5_d10 | xor": null
+      },
+      "legend_extra": [
+        {
+          "name": "delay 5",
+          "dash": "solid",
+          "symbol": "line-ew"
+        },
+        {
+          "name": "delay 10",
+          "dash": "dot",
+          "symbol": "line-ew"
+        },
+        {
+          "name": "override",
+          "symbol": "circle"
+        },
+        {
+          "name": "xor",
+          "symbol": "circle-open"
+        }
+      ],
+      "legend_pos": {
+        "orientation": "h",
+        "x": 0.5,
+        "xanchor": "center",
+        "y": 0.99,
+        "yanchor": "top"
+      }
+    }
+  }
+}

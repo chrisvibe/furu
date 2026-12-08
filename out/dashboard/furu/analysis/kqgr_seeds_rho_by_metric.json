@@ -1,0 +1,71 @@
+{
+  "x-axis": "target",
+  "y-axis": [
+    "rho"
+  ],
+  "color-by-factor": [
+    "metric"
+  ],
+  "legend-show-factor-name": [],
+  "setting-marker-size": 7,
+  "setting-marker-opacity": 1,
+  "fields-expr": "rho_lo = rho - rho_se\nrho_hi = rho + rho_se",
+  "filter-expr": "",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "seeds"
+      ],
+      "grid": [
+        "design"
+      ],
+      "setting": [
+        "last_steal_t5"
+      ]
+    },
+    "figure": {
+      "facet": {
+        "col": "readout",
+        "title": "{readout}",
+        "spacing": [
+          0.06,
+          0.06
+        ],
+        "order": {
+          "readout": [
+            "final-state",
+            "summed"
+          ]
+        }
+      },
+      "error_bars": [
+        {
+          "lo": "rho_lo",
+          "hi": "rho_hi"
+        }
+      ],
+      "names": {
+        "kq": "KQ",
+        "gr": "GR",
+        "delta": "\u0394"
+      },
+      "y_title": "Spearman \u03c1 within a design (test C)",
+      "axes": {
+        "x": {
+          "categoryorder": "array",
+          "categoryarray": [
+            "density_w3_d5",
+            "density_w5_d5",
+            "density_w3_d10",
+            "density_w5_d10",
+            "parity_w3_d5",
+            "parity_w5_d5",
+            "parity_w3_d10",
+            "parity_w5_d10"
+          ],
+          "tickangle": -35
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the paper below."
+title: "Optimal Connectivity of Random Boolean Networks for Reservoir Computing: code and data"
+type: software
+authors:
+  - family-names: Vibe
+    given-names: Christopher Michael Skeide
+    affiliation: "Østfold University of Applied Sciences"
+    orcid: "https://orcid.org/0009-0009-6098-5394"
+repository-code: "https://github.com/chrisvibe/furu"
+license: MIT
+keywords:
+  - reservoir computing
+  - random Boolean networks
+  - cellular automata
+  - criticality
+  - input fan-out
+  - kernel quality
+preferred-citation:
+  type: conference-paper
+  title: "Optimal Connectivity of Random Boolean Networks for Reservoir Computing"
+  authors:
+    - family-names: Vibe
+      given-names: Christopher Michael Skeide
+      affiliation: "Østfold University of Applied Sciences"
+      orcid: "https://orcid.org/0009-0009-6098-5394"
+    - family-names: Hubin
+      given-names: Aliaksandr
+      affiliation: "Norwegian University of Life Sciences"
+      orcid: "https://orcid.org/0000-0002-3244-6571"
+    - family-names: Nichele
+      given-names: Stefano
+      affiliation: "Østfold University of Applied Sciences"
+      orcid: "https://orcid.org/0000-0003-4696-9872"
+  conference:
+    name: "ASCAT 2027"
+    date-start: 2027-03-03
+    date-end: 2027-03-05
+  collection-title: "Communications in Computer and Information Science"
+  publisher:
+    name: "Springer Nature"
+  year: 2027

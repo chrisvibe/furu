@@ -1,0 +1,57 @@
+{
+  "x-axis": "I_redundancy",
+  "y-axis": [
+    "k"
+  ],
+  "color-by-factor": [
+    "series"
+  ],
+  "legend-show-factor-name": [],
+  "setting-marker-size": 6,
+  "setting-marker-opacity": 1,
+  "filter-expr": "",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "k_by_drive"
+      ],
+      "grid": [
+        "design"
+      ]
+    },
+    "figure": {
+      "facet": {
+        "col": "readout",
+        "title": "{readout} readout",
+        "spacing": [
+          0.06,
+          0.06
+        ],
+        "order": {
+          "readout": [
+            "final-state",
+            "summed"
+          ]
+        }
+      },
+      "trace_mode": "lines+markers",
+      "axes": {
+        "y": {
+          "range": [
+            1,
+            3.25
+          ]
+        }
+      },
+      "error_bars": [
+        {
+          "lo": "k_lo",
+          "hi": "k_hi",
+          "width": 1.5,
+          "cap": 4
+        }
+      ],
+      "x_dodge": 0.1
+    }
+  }
+}

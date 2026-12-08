@@ -1,0 +1,45 @@
+{
+    "config_path": [
+        "out/furu/grid_search/final/design/analysis/polar.csv"
+    ],
+    "fields_expr": "",
+    "filter_expr": "readout == 'final-state'",
+    "metric": "acc",
+    "agg_mode": "max",
+    "factors": [
+        "I_perturbation",
+        "I_redundancy"
+    ],
+    "contours": "target",
+    "reference": null,
+    "direction_labels": [
+        "on"
+    ],
+    "theme": [],
+    "selected_constraints": [],
+    "column_state": [],
+    "radial_min": 0.5,
+    "radial_max": 1.0,
+    "trace_visibility": {
+        "density w3 d0|lines": "legendonly",
+        "density w3 d0|markers": "legendonly",
+        "density w3 d5|lines": "legendonly",
+        "density w3 d5|markers": "legendonly",
+        "density w3 d10|lines": "legendonly",
+        "density w3 d10|markers": "legendonly",
+        "density w5 d0|lines": "legendonly",
+        "density w5 d0|markers": "legendonly",
+        "parity w3 d0|lines": "legendonly",
+        "parity w3 d0|markers": "legendonly",
+        "parity w3 d5|lines": "legendonly",
+        "parity w3 d5|markers": "legendonly",
+        "parity w3 d10|lines": "legendonly",
+        "parity w3 d10|markers": "legendonly",
+        "parity w5 d0|lines": "legendonly",
+        "parity w5 d0|markers": "legendonly"
+    },
+    "sort_mode": "gray",
+    "center_seam": [
+        "on"
+    ]
+}

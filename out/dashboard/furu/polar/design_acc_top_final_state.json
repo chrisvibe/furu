@@ -1,0 +1,28 @@
+{
+    "config_path": [
+        "config/temporal/multihead/final/design.yaml"
+    ],
+    "fields_expr": "",
+    "filter_expr": "readout == 'final-state'",
+    "metric": "accuracy_dev",
+    "agg_mode": "max",
+    "factors": [
+        "I_perturbation",
+        "I_redundancy"
+    ],
+    "contours": "target",
+    "reference": null,
+    "direction_labels": [
+        "on"
+    ],
+    "theme": [],
+    "selected_constraints": [],
+    "column_state": [],
+    "radial_min": 0.45,
+    "radial_max": 1.0,
+    "trace_visibility": {},
+    "sort_mode": "gray",
+    "center_seam": [
+        "on"
+    ]
+}

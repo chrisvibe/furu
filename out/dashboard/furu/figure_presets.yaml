@@ -1,0 +1,92 @@
+# Shared figure presets for the furu (bit-stream paper) views: dashboards/utils.py load_figure_presets.
+# Every scatter view under this folder reads it; edit here, not in each view. Re-read on change.
+#
+# series: one colour per series in every figure (palette index, same in both themes), its line dash (optional),
+#   and the legend label it exports with. A trace takes it when its group is the series name, or via color_offsets {"series": <name>}.
+# axis_titles: export axis titles per column, for views with an _extras.figure block.
+# figure: defaults under every view's _extras.figure; the view's own keys win.
+# factors: ordered colour factors (column: levels, scale, range, label): one colour per level in every view
+#   coloured by the column, sampled over the full level list, and the legend label each level exports with;
+#   tick: a level's compact spelling (format or {level: text}), joined on a polar's angles ('O64').
+# text: export text sizes under ?font=, as ratios of the font (missing keys keep the code defaults).
+series:
+  # readouts, as the paper's text spells them before "readout"
+  classification: {color: 0, label: final-state}
+  time-series:    {color: 1, label: summed}
+  # task heads: colour = task (w5: blue majority, orange parity; w3 a nearby shade, hidden in the paper views),
+  # dash = delay (d5 solid, d10 dot; d0, the pilot's most recent window, dashdot).
+  # The data keeps the name density (the cellular-automata literature's); the paper and these labels say majority.
+  density_w3_d0:  {color: 8, dash: dashdot, label: majority w3 d0}
+  density_w3_d5:  {color: 8, dash: solid, label: majority w3 d5}
+  density_w3_d10: {color: 8, dash: dot, label: majority w3 d10}
+  density_w5_d0:  {color: 0, dash: dashdot, label: majority w5 d0}
+  density_w5_d5:  {color: 0, dash: solid, label: majority w5 d5}
+  density_w5_d10: {color: 0, dash: dot, label: majority w5 d10}
+  parity_w3_d0:   {color: 3, dash: dashdot, label: parity w3 d0}
+  parity_w3_d5:   {color: 3, dash: solid, label: parity w3 d5}
+  parity_w3_d10:  {color: 3, dash: dot, label: parity w3 d10}
+  parity_w5_d0:   {color: 1, dash: dashdot, label: parity w5 d0}
+  parity_w5_d5:   {color: 1, dash: solid, label: parity w5 d5}
+  parity_w5_d10:  {color: 1, dash: dot, label: parity w5 d10}
+  # tasks (k_by_drive) and delta's peak
+  density:    {color: 0, label: majority}
+  parity:     {color: 1, label: parity}
+  delta:      {color: 2, dash: dash, label: "Δ"}
+  # perturbation; the marker carries it where colour is the task (design_acc_by_r_*: filled override, open xor)
+  override:   {color: 0, symbol: circle, label: override}
+  xor:        {color: 1, symbol: circle-open, label: xor}
+  # KQ/GR metrics
+  kqgr_kq:    {color: 0, label: KQ}
+  kqgr_gr:    {color: 1, label: GR}
+  kqgr_delta: {color: 2, label: "Δ"}
+axis_titles:
+  R_k_avg: "k̄"
+  k_best: "k̄<sup>*</sup>"   # the paper's \kbest
+  k: "k̄<sup>*</sup>"
+  k_top: "k̄ of the top reservoir"
+  acc: design accuracy
+  delta: "design mean Δ = KQ − GR"
+  kq: "design mean KQ (rank)"
+  "acc (max)": "best design accuracy"   # the polar's metric (polar.csv acc: the seed median of the best design, chosen on the pilot)
+  accuracy_dev: dev accuracy
+  accuracy_test: test accuracy
+  design_acc: design accuracy (median of 20)
+  log2_r: "log<sub>2</sub> r (input fan-out)"
+  acc_mean: mean channel accuracy
+  acc_min: worst channel accuracy
+  cap: capacity (channels)
+  cap_frac: capacity / c
+  log2_c: "log<sub>2</sub> c (channels)"
+  log2_drive: "log<sub>2</sub> c·r (driven nodes)"
+  I_redundancy: input fan-out r
+  rho_cell_mean: "Spearman ρ (within cell)"
+  rho: "Spearman ρ"
+  nbce: "BCE / ln 2"
+  kqgr_kq: "KQ (rank)"
+  kqgr_gr: "GR (rank)"
+  kqgr_delta: "Δ = KQ − GR"
+  target: task variant
+  # variance factors (design_variance_share_by_factor)
+  I_perturbation: injection
+  I_ticks: ticks
+  R_self_loops: self-loops
+  R_init: init
+  r_x_k: "r × k̄"
+  r_x_k_x_perturbation: "r × k̄ × injection"
+  factor: factor
+  share: share of design-accuracy variance
+  acc_test: test accuracy (best design)
+  acc_top_test: test accuracy (top reservoir)
+figure:
+  legend: per-series
+  legend_swatch: line
+  title: false
+factors:
+  # Viridis without its pale yellow end (unreadable on white)
+  I_redundancy: {scale: Viridis, range: [0, 0.85], levels: [1, 2, 4, 8, 16, 32, 64, 128, 256, 512], label: "r = {}", tick: "{}"}
+  R_self_loops: {scale: Viridis, range: [0.1, 0.9], levels: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 1.0], label: "s = {}"}   # from 0.1: s = 0 and 0.1 apart at paper size
+  I_perturbation: {tick: {override: O, xor: X}}   # polar angles 'O64', 'X4': injection, then r
+  I_ticks: {symbols: {1: circle, 2: circle-open}}   # the marker, where colour is another factor (design_op_*)
+  drive:        {scale: Viridis, range: [0, 0.85], levels: [1, 2, 4, 8, 16, 32, 64, 128, 256, 512], label: "c·r = {}"}   # c·r <= 512 nodes
+text:
+  ticks: 0.85   # ≈ 8 pt beside 9 pt axis titles in the 122 mm LNCS block (#194)
