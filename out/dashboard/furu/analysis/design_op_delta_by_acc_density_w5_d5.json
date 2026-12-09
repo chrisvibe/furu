@@ -1,0 +1,97 @@
+{
+    "x-axis": "delta",
+    "y-axis": [
+        "acc"
+    ],
+    "color-by-factor": [
+        "R_self_loops",
+        "I_ticks"
+    ],
+    "legend-show-factor-name": [],
+    "setting-marker-size": 10,
+    "setting-marker-opacity": 1,
+    "filter-expr": "readout == 'final-state' & target == 'density_w5_d5'",
+    "_extras": {
+        "factor_filters": {
+            "table": [
+                "design_op"
+            ],
+            "grid": [
+                "design"
+            ]
+        },
+        "figure": {
+            "trace_mode": "markers",
+            "axes": {
+                "y": {
+                    "range": [
+                        0.45,
+                        0.9
+                    ],
+                    "tickmode": "array",
+                    "tickvals": [
+                        0.0,
+                        0.1,
+                        0.2,
+                        0.3,
+                        0.4,
+                        0.5,
+                        0.6,
+                        0.7,
+                        0.8,
+                        0.9,
+                        1.0
+                    ],
+                    "ticktext": [
+                        "0",
+                        "10",
+                        "20",
+                        "30",
+                        "40",
+                        "50",
+                        "60",
+                        "70",
+                        "80",
+                        "90",
+                        "100"
+                    ]
+                }
+            },
+            "x_title": "Δ (mean over the reservoirs of a design)",
+            "y_title": "design accuracy (%)",
+            "names": {
+                "0.0 | 1": "s = 0",
+                "0.1 | 1": "s = 0.1",
+                "0.2 | 1": "s = 0.2",
+                "0.3 | 1": "s = 0.3",
+                "0.4 | 1": "s = 0.4",
+                "0.5 | 1": "s = 0.5",
+                "1.0 | 1": "s = 1",
+                "0.0 | 2": null,
+                "0.1 | 2": null,
+                "0.2 | 2": null,
+                "0.3 | 2": null,
+                "0.4 | 2": null,
+                "0.5 | 2": null,
+                "1.0 | 2": null
+            },
+            "legend_extra": [
+                {
+                    "name": "1 tick",
+                    "symbol": "circle"
+                },
+                {
+                    "name": "2 ticks",
+                    "symbol": "circle-open"
+                }
+            ],
+            "legend_pos": {
+                "orientation": "v",
+                "x": 1.02,
+                "xanchor": "left",
+                "y": 1,
+                "yanchor": "top"
+            }
+        }
+    }
+}

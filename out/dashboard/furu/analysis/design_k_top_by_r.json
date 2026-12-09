@@ -1,0 +1,67 @@
+{
+  "x-axis": "I_redundancy",
+  "y-axis": [
+    "k_top"
+  ],
+  "color-by-factor": [
+    "target"
+  ],
+  "legend-show-factor-name": [],
+  "setting-marker-size": 6,
+  "setting-marker-opacity": 1,
+  "filter-expr": "",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "best_k"
+      ],
+      "grid": [
+        "design"
+      ]
+    },
+    "figure": {
+      "facet": {
+        "col": "readout",
+        "title": "{readout}",
+        "spacing": [
+          0.06,
+          0.06
+        ],
+        "order": {
+          "readout": [
+            "final-state",
+            "summed"
+          ]
+        }
+      },
+      "trace_mode": "lines+markers",
+      "axes": {
+        "x": {
+          "type": "log",
+          "tickvals": [
+            1,
+            4,
+            16,
+            64,
+            256,
+            512
+          ],
+          "ticktext": [
+            "1",
+            "4",
+            "16",
+            "64",
+            "256",
+            "512"
+          ]
+        },
+        "y": {
+          "range": [
+            1,
+            7
+          ]
+        }
+      }
+    }
+  }
+}

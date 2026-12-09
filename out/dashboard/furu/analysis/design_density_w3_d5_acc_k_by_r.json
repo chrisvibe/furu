@@ -1,0 +1,174 @@
+{
+  "x-axis": "R_k_avg",
+  "y-axis": "acc",
+  "x-jitter-toggle": [],
+  "x-jitter-min": -0.5,
+  "x-jitter-max": 0.5,
+  "x-bin-width": 0.25,
+  "y-jitter-toggle": [],
+  "y-jitter-min": -0.5,
+  "y-jitter-max": 0.5,
+  "color-by-factor": [
+    "I_redundancy"
+  ],
+  "color-by-values": [
+    "1",
+    "2",
+    "4",
+    "8",
+    "16",
+    "32",
+    "64",
+    "128",
+    "256",
+    "512"
+  ],
+  "color-scale-picker": "Viridis",
+  "color-scale-reverse": [],
+  "agg-group-by": [
+    "I_redundancy"
+  ],
+  "agg-y-mode": "mean",
+  "filter-expr": "",
+  "fields-expr": "",
+  "setting-display-points": 10000,
+  "setting-discrete-threshold": 100,
+  "setting-marker-size": 5,
+  "setting-marker-opacity": 0.7,
+  "color-as-continuous": [],
+  "legend-show-factor-name": [],
+  "skip-sparse-factors": [
+    "on"
+  ],
+  "overlay-dots-toggle": [],
+  "overlay-line-toggle": [
+    "on"
+  ],
+  "overlay-line-width": 2,
+  "overlay-line-opacity": 1,
+  "overlay-spline-k": 1,
+  "overlay-spline-s": null,
+  "overlay-per-line-toggle": [],
+  "overlay-spline-ks": [],
+  "overlay-anchor-left": [],
+  "overlay-anchor-right": [],
+  "overlay-y-styles": [],
+  "theme-toggle": [],
+  "_extras": {
+    "factor_filters": {
+      "readout": [
+        "final-state"
+      ],
+      "target": [
+        "density_w3_d5"
+      ],
+      "I_perturbation": [
+        "override"
+      ],
+      "I_redundancy": [],
+      "I_ticks": [
+        "1"
+      ],
+      "R_init": [
+        "random"
+      ],
+      "R_self_loops": [
+        "0.0"
+      ],
+      "R_k_avg": [],
+      "n": [],
+      "table": [
+        "cells"
+      ],
+      "variant": [
+        "main"
+      ],
+      "grid": [
+        "design"
+      ],
+      "ref_acc": [],
+      "ref_I_redundancy": [],
+      "ref_R_k_avg": [],
+      "solved": [],
+      "ref_solved": [],
+      "probe1_acc": [],
+      "probe1_I_redundancy": [],
+      "probe1_R_k_avg": [],
+      "k_opt": [],
+      "k_lo": [],
+      "k_hi": [],
+      "n_k_solved": [],
+      "factor": [],
+      "level": [],
+      "reference": [],
+      "n_pairs": [],
+      "d_k_opt": [],
+      "kqgr_evaluation": [],
+      "kqgr_tau": [],
+      "kqgr_tau_mode": [],
+      "metric": [],
+      "miss_const": [],
+      "miss_drive": [],
+      "bias": [],
+      "n_designs": [],
+      "k": [],
+      "r": [],
+      "not_converged": [],
+      "lstsq_fallback": [],
+      "saturated": [],
+      "acc_not_converged": [],
+      "half": [],
+      "feature": [],
+      "frac_pos": [],
+      "cells": [],
+      "task": [],
+      "window": [],
+      "delay": [],
+      "c": [],
+      "drive": [],
+      "all_solved": [],
+      "k_best": []
+    },
+    "derived_filter_filters": {
+      "n_both_solved": [],
+      "miss": [],
+      "rho_pooled": [],
+      "rho_cell_mean": [],
+      "guard": [],
+      "guard_events_mean": [],
+      "acc_converged": []
+    },
+    "color_offsets": {},
+    "viewport": {
+      "xaxis": null,
+      "yaxis": [
+        0,
+        1
+      ]
+    },
+    "trace_visibility": {
+      "1|markers": false,
+      "4|markers": false,
+      "16|markers": false,
+      "64|markers": false,
+      "256|markers": false,
+      "512|markers": false,
+      "1|lines": true,
+      "4|lines": true,
+      "16|lines": true,
+      "64|lines": true,
+      "256|lines": true,
+      "512|lines": true,
+      "solved|lines": true
+    },
+    "figure": {
+      "hlines": [
+        {
+          "y": 0.7,
+          "label": "solved",
+          "dash": "dot"
+        }
+      ]
+    }
+  }
+}

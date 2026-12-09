@@ -1,0 +1,177 @@
+{
+  "x-axis": "R_k_avg",
+  "y-axis": [
+    "kqgr_kq",
+    "kqgr_gr",
+    "kqgr_delta"
+  ],
+  "x-jitter-toggle": [],
+  "x-jitter-min": -0.5,
+  "x-jitter-max": 0.5,
+  "x-bin-width": 0.1,
+  "y-jitter-toggle": [],
+  "y-jitter-min": -0.5,
+  "y-jitter-max": 0.5,
+  "color-by-factor": [
+    "_selection_"
+  ],
+  "color-by-values": [],
+  "color-scale-picker": "Viridis",
+  "color-scale-reverse": [],
+  "agg-group-by": [
+    "L_universe",
+    "L_universe_label",
+    "D_tau",
+    "D_evaluation",
+    "R_init",
+    "R_n_nodes",
+    "R_k_avg",
+    "R_mode"
+  ],
+  "agg-y-mode": "mean",
+  "filter-expr": "",
+  "fields-expr": "kqgr_delta = np.abs(kqgr_delta)",
+  "setting-display-points": 10000,
+  "setting-discrete-threshold": 100,
+  "setting-marker-size": 8,
+  "setting-marker-opacity": 1,
+  "color-as-continuous": [],
+  "legend-show-factor-name": [],
+  "skip-sparse-factors": [
+    "on"
+  ],
+  "overlay-dots-toggle": [
+    "on"
+  ],
+  "overlay-line-toggle": [
+    "on"
+  ],
+  "overlay-line-width": 2,
+  "overlay-line-opacity": 1,
+  "overlay-spline-k": 1,
+  "overlay-spline-s": null,
+  "overlay-per-line-toggle": [
+    "on"
+  ],
+  "overlay-spline-ks": [
+    [
+      3,
+      50
+    ],
+    [
+      3,
+      50
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ],
+    [
+      1,
+      null
+    ]
+  ],
+  "overlay-anchor-left": [
+    "on"
+  ],
+  "overlay-anchor-right": [
+    "on"
+  ],
+  "overlay-y-styles": [
+    {
+      "symbol": "triangle-up",
+      "dash": "longdash"
+    },
+    {
+      "symbol": "triangle-down",
+      "dash": "dash"
+    },
+    {
+      "symbol": "diamond",
+      "dash": "dot"
+    }
+  ],
+  "theme-toggle": [],
+  "_extras": {
+    "factor_filters": {
+      "kqgr_delta": [],
+      "L_universe": [],
+      "L_universe_label": [
+        "shared pool"
+      ],
+      "D_tau": [
+        "3"
+      ],
+      "D_evaluation": [],
+      "R_init": [
+        "random"
+      ],
+      "R_n_nodes": [
+        "25"
+      ],
+      "R_k_avg": [],
+      "R_mode": [
+        "heterogeneous",
+        "homogeneous"
+      ],
+      "O_mode": [
+        "final-state"
+      ]
+    },
+    "derived_filter_filters": {
+      "j": []
+    },
+    "color_offsets": {
+      "heterogeneous [kqgr_kq]::line": {
+        "h": 2
+      },
+      "heterogeneous [kqgr_gr]::line": {
+        "h": 2
+      },
+      "heterogeneous [kqgr_delta]::line": {
+        "h": 2
+      },
+      "homogeneous [kqgr_kq]": {
+        "h": 0
+      },
+      "homogeneous [kqgr_gr]": {
+        "h": 0
+      },
+      "homogeneous [kqgr_delta]": {
+        "h": 0
+      },
+      "heterogeneous [kqgr_kq]": {
+        "h": 1
+      },
+      "heterogeneous [kqgr_gr]": {
+        "h": 1
+      },
+      "heterogeneous [kqgr_delta]": {
+        "h": 1
+      }
+    },
+    "viewport": null,
+    "trace_visibility": {
+      "heterogeneous [kqgr_kq]|markers": true,
+      "heterogeneous [kqgr_gr]|markers": true,
+      "heterogeneous [kqgr_delta]|markers": true,
+      "homogeneous [kqgr_kq]|markers": true,
+      "homogeneous [kqgr_gr]|markers": true,
+      "homogeneous [kqgr_delta]|markers": true,
+      "heterogeneous [kqgr_kq]|lines": true,
+      "heterogeneous [kqgr_gr]|lines": true,
+      "heterogeneous [kqgr_delta]|lines": true,
+      "homogeneous [kqgr_kq]|lines": "legendonly",
+      "homogeneous [kqgr_gr]|lines": "legendonly",
+      "homogeneous [kqgr_delta]|lines": "legendonly"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "x-axis": "target",
+  "y-axis": [
+    "gain_delta",
+    "gain_oracle"
+  ],
+  "color-by-factor": [],
+  "legend-show-factor-name": [],
+  "setting-marker-size": 7,
+  "setting-marker-opacity": 1,
+  "filter-expr": "metric == 'delta'",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "seeds"
+      ],
+      "grid": [
+        "design"
+      ],
+      "setting": [
+        "last_steal_t5"
+      ]
+    },
+    "figure": {
+      "facet": {
+        "col": "readout",
+        "title": "{readout}",
+        "spacing": [
+          0.06,
+          0.06
+        ],
+        "order": {
+          "readout": [
+            "final-state",
+            "summed"
+          ]
+        }
+      },
+      "names": {
+        "gain_delta": "max-\u0394 seed",
+        "gain_oracle": "best seed (oracle)"
+      },
+      "y_title": "dev accuracy gain over the design mean",
+      "axes": {
+        "x": {
+          "categoryorder": "array",
+          "categoryarray": [
+            "density_w3_d5",
+            "density_w5_d5",
+            "density_w3_d10",
+            "density_w5_d10",
+            "parity_w3_d5",
+            "parity_w5_d5",
+            "parity_w3_d10",
+            "parity_w5_d10"
+          ],
+          "tickangle": -35
+        },
+        "y": {
+          "range": [
+            0,
+            0.3
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+    "x-axis": "kq",
+    "y-axis": [
+        "acc"
+    ],
+    "color-by-factor": [
+        "R_self_loops"
+    ],
+    "legend-show-factor-name": [],
+    "setting-marker-size": 6,
+    "setting-marker-opacity": 1,
+    "filter-expr": "readout == 'final-state' & target == 'parity_w5_d10'",
+    "_extras": {
+        "factor_filters": {
+            "table": [
+                "design_op"
+            ],
+            "grid": [
+                "design"
+            ]
+        },
+        "figure": {
+            "trace_mode": "markers",
+            "legend_pos": {
+                "x": 0.98,
+                "y": 0.98,
+                "xanchor": "right",
+                "yanchor": "top"
+            }
+        },
+        "viewport": {
+            "yaxis": [
+                0.48,
+                0.62
+            ]
+        }
+    },
+    "color-as-continuous": [],
+    "color-scale-picker": "Viridis"
+}

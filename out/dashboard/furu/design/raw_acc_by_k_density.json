@@ -1,0 +1,137 @@
+{
+    "x-axis": "R_k_avg",
+    "y-axis": [
+        "accuracy_dev"
+    ],
+    "x-jitter-toggle": [
+        "on"
+    ],
+    "x-jitter-min": -0.06,
+    "x-jitter-max": 0.06,
+    "x-bin-width": 1,
+    "y-jitter-toggle": [],
+    "y-jitter-min": -0.5,
+    "y-jitter-max": 0.5,
+    "color-by-factor": [
+        "I_redundancy"
+    ],
+    "color-by-values": [],
+    "color-scale-picker": "Viridis",
+    "color-scale-reverse": [],
+    "agg-group-by": [],
+    "agg-y-mode": "raw",
+    "filter-expr": "readout == 'final-state' & target == 'density_w5_d5' & I_perturbation == 'override' & I_ticks == '1' & R_self_loops == 0 & I_redundancy in [4, 256]",
+    "fields-expr": "",
+    "setting-display-points": 200000,
+    "setting-discrete-threshold": 100,
+    "setting-marker-size": 4,
+    "setting-marker-opacity": 0.45,
+    "color-as-continuous": [],
+    "legend-show-factor-name": [],
+    "skip-sparse-factors": [
+        "on"
+    ],
+    "overlay-dots-toggle": [
+        "on"
+    ],
+    "overlay-line-toggle": [],
+    "overlay-line-width": 2,
+    "overlay-line-opacity": 1,
+    "overlay-spline-k": 1,
+    "overlay-spline-s": null,
+    "overlay-per-line-toggle": [],
+    "overlay-spline-ks": [],
+    "overlay-anchor-left": [],
+    "overlay-anchor-right": [],
+    "overlay-y-styles": [],
+    "theme-toggle": [],
+    "_extras": {
+        "factor_filters": {
+            "j": [],
+            "reservoir_id": [],
+            "readout": [],
+            "I_perturbation": [],
+            "I_redundancy": [],
+            "I_ticks": [],
+            "R_init": [],
+            "R_self_loops": [],
+            "R_k_avg": [],
+            "R_mode": [],
+            "target": [],
+            "fit_converged": [],
+            "fit_guard_events": [],
+            "fit_lstsq_fallbacks": [],
+            "fit_saturated": [],
+            "floor": [],
+            "task": [],
+            "window": [],
+            "delay": []
+        },
+        "derived_filter_filters": {},
+        "color_offsets": {},
+        "viewport": {
+            "xaxis": [
+                0.8,
+                4.2
+            ],
+            "yaxis": [
+                0.4,
+                1.02
+            ]
+        },
+        "trace_visibility": {
+            "100 %|markers": true
+        },
+        "figure": {
+            "rings": [
+                {
+                    "where": "accuracy_dev >= 0.9995",
+                    "label": "100 %",
+                    "size": 8
+                }
+            ],
+            "legend_pos": {
+                "x": 0.98,
+                "y": 0.98,
+                "xanchor": "right",
+                "yanchor": "top"
+            },
+            "axes": {
+                "y": {
+                    "tickmode": "array",
+                    "tickvals": [
+                        0.0,
+                        0.1,
+                        0.2,
+                        0.3,
+                        0.4,
+                        0.5,
+                        0.6,
+                        0.7,
+                        0.8,
+                        0.9,
+                        1.0
+                    ],
+                    "ticktext": [
+                        "0",
+                        "10",
+                        "20",
+                        "30",
+                        "40",
+                        "50",
+                        "60",
+                        "70",
+                        "80",
+                        "90",
+                        "100"
+                    ]
+                }
+            },
+            "y_title": "dev accuracy (%)"
+        }
+    },
+    "heatmap-toggle": [],
+    "heatmap-dx": 16,
+    "heatmap-dy": 4,
+    "heatmap-min-n": 5
+}

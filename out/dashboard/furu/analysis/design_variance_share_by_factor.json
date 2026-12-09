@@ -1,0 +1,61 @@
+{
+  "x-axis": "factor",
+  "y-axis": [
+    "share"
+  ],
+  "color-by-factor": [
+    "target"
+  ],
+  "legend-show-factor-name": [],
+  "setting-marker-size": 7,
+  "setting-marker-opacity": 1,
+  "filter-expr": "",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "variance"
+      ],
+      "grid": [
+        "design"
+      ]
+    },
+    "figure": {
+      "facet": {
+        "col": "readout",
+        "title": "{readout}",
+        "spacing": [
+          0.06,
+          0.06
+        ],
+        "order": {
+          "readout": [
+            "final-state",
+            "summed"
+          ]
+        }
+      },
+      "axes": {
+        "x": {
+          "categoryorder": "array",
+          "categoryarray": [
+            "I_redundancy",
+            "R_k_avg",
+            "r_x_k",
+            "r_x_k_x_perturbation",
+            "I_perturbation",
+            "I_ticks",
+            "R_self_loops",
+            "R_init"
+          ],
+          "tickangle": -35
+        },
+        "y": {
+          "range": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

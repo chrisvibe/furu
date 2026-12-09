@@ -1,0 +1,21 @@
+{
+    "config_path": ["config/temporal/multihead/final/design.yaml"],
+    "fields_expr": "",
+    "filter_expr": "(readout == 'final-state') & (target == 'density_w3_d5') & (I_perturbation == 'override')",
+    "metric": "accuracy_dev",
+    "agg_mode": "mean",
+    "factors": [
+        "I_redundancy",
+        "I_ticks",
+        "R_self_loops"
+    ],
+    "contours": "R_k_avg",
+    "theme": [],
+    "selected_constraints": [],
+    "column_state": [],
+    "radial_min": null,
+    "radial_max": null,
+    "trace_visibility": {},
+    "sort_mode": "gray",
+    "center_seam": ["on"]
+}

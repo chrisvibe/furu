@@ -1,0 +1,79 @@
+{
+ "results_version": 2,
+ "jobs": {
+  "pi_kqgr": {
+   "reservoir_id": "cc1491b1300ab2d3",
+   "build": "e472c2971c10e999",
+   "own.accuracy": [
+    0.078,
+    0.0,
+    0.0
+   ],
+   "own.loss": [
+    0.2277,
+    0.4104,
+    0.3419
+   ],
+   "own.kqgr": [
+    14,
+    10
+   ]
+  },
+  "temporal_heads": {
+   "reservoir_id": "85ceba39edb99e57",
+   "build": "23adf5d443e527f8",
+   "summed.accuracy": [
+    0.6875,
+    0.7264,
+    0.7415
+   ],
+   "summed.loss": [
+    0.5879,
+    0.5443,
+    0.5613
+   ],
+   "final-state.accuracy": [
+    0.5566,
+    0.5179,
+    0.4878
+   ],
+   "final-state.loss": [
+    0.6866,
+    0.6953,
+    0.7036
+   ]
+  },
+  "temporal_kqgr": {
+   "reservoir_id": "85ceba39edb99e57",
+   "build": "23adf5d443e527f8",
+   "summed.accuracy": [
+    0.6875,
+    0.7264,
+    0.7415
+   ],
+   "summed.loss": [
+    0.5879,
+    0.5443,
+    0.5613
+   ],
+   "summed.kqgr": [
+    2,
+    2
+   ],
+   "final-state.accuracy": [
+    0.5566,
+    0.5179,
+    0.4878
+   ],
+   "final-state.loss": [
+    0.6866,
+    0.6953,
+    0.7036
+   ],
+   "final-state.kqgr": [
+    2,
+    1
+   ]
+  }
+ }
+}

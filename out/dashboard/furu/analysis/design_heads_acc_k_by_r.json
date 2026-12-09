@@ -1,0 +1,79 @@
+{
+  "x-axis": "R_k_avg",
+  "y-axis": [
+    "acc"
+  ],
+  "color-by-factor": [
+    "I_redundancy"
+  ],
+  "color-by-values": [
+    "1",
+    "4",
+    "16",
+    "64",
+    "256",
+    "512"
+  ],
+  "agg-group-by": [
+    "I_redundancy",
+    "readout",
+    "target"
+  ],
+  "agg-y-mode": "max",
+  "x-bin-width": 0.25,
+  "legend-show-factor-name": [],
+  "setting-marker-size": 3,
+  "setting-marker-opacity": 1,
+  "overlay-dots-toggle": [],
+  "overlay-line-toggle": [
+    "on"
+  ],
+  "overlay-line-width": 1.5,
+  "filter-expr": "",
+  "_extras": {
+    "factor_filters": {
+      "table": [
+        "cells"
+      ],
+      "grid": [
+        "design"
+      ]
+    },
+    "figure": {
+      "facet": {
+        "row": "target",
+        "col": "readout",
+        "title": "{readout} \u00b7 {target}",
+        "spacing": [
+          0.06,
+          0.03
+        ],
+        "title_on": "all",
+        "order": {
+          "readout": [
+            "final-state",
+            "summed"
+          ],
+          "target": [
+            "density_w3_d5",
+            "density_w5_d5",
+            "density_w3_d10",
+            "density_w5_d10",
+            "parity_w3_d5",
+            "parity_w5_d5",
+            "parity_w3_d10",
+            "parity_w5_d10"
+          ]
+        }
+      },
+      "axes": {
+        "y": {
+          "range": [
+            0.45,
+            1
+          ]
+        }
+      }
+    }
+  }
+}
